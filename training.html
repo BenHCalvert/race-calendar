@@ -12,7 +12,7 @@
 .hero{grid-template-columns:1fr 260px}
 
 /* Periodization */
-.periods{display:grid;grid-template-columns:repeat(8,1fr);gap:10px}
+.periods{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
 .period{
   border:1px dashed var(--dash);padding:16px 14px;
   display:flex;flex-direction:column;min-height:170px;position:relative;
@@ -106,6 +106,7 @@
   .lb-row .lb-action{display:none}
 }
 @media(max-width:680px){
+  .hero{grid-template-columns:1fr}
   .periods{grid-template-columns:1fr 1fr}
   .sessions,.principles,.gt-card{grid-template-columns:1fr}
 }
@@ -129,8 +130,8 @@
   <div class="hero-meta">
     SEASON 2026–2027<br>
     FRAMEWORK: UA + TRPM<br>
-    PHASE: MTB BUILD<br>
-    A-RACE: GRAND TRAVERSE MAR 2027
+    PHASE: SKI BASE<br>
+    A-RACE: GRAND TRAVERSE MAR 28, 2027
   </div>
 </div>
 
@@ -145,47 +146,61 @@
       <div class="p-focus">Aerobic base on bike. Re-establish volume after ski season.</div>
     </div>
 
-    <div class="period active">
+    <div class="period done">
       <span class="p-num">Block 02</span>
-      <span class="p-active-tag">● ACTIVE</span>
       <div class="p-name">MTB Build</div>
       <div class="p-dates">MAY–JUN 2026</div>
-      <div class="p-focus">Volume + structured intensity. Tuesday Z4 intervals, Saturday long Z2.</div>
+      <div class="p-focus">Volume + structured intensity. Tuesday threshold intervals, Saturday long Z2.</div>
     </div>
 
-    <div class="period">
+    <div class="period done">
       <span class="p-num">Block 03</span>
       <div class="p-name">MTB Peak / Race</div>
       <div class="p-dates">JUL–SEP 2026</div>
-      <div class="p-focus">MTB racing peak (Galena, Borah). Shift toward trail objectives late summer.</div>
+      <div class="p-focus">MTB racing and big mountain rides through late summer.</div>
     </div>
 
-    <div class="period">
+    <div class="period done">
       <span class="p-num">Block 04</span>
       <div class="p-name">Ski Transition</div>
       <div class="p-dates">OCT–NOV 2026</div>
-      <div class="p-focus">Strength block. Eagle Island CX (Oct 31–Nov 1) as last bike intensity. Early skinning on snow when available. Drop bike volume.</div>
+      <div class="p-focus">Strength block. Eagle Island CX (Oct 31–Nov 1) as last bike intensity. Drop bike volume.</div>
     </div>
 
-    <div class="period">
+    <div class="period active">
       <span class="p-num">Block 05</span>
-      <div class="p-name">Ski Base Build</div>
-      <div class="p-dates">DEC 2026 – JAN 2027</div>
-      <div class="p-focus">Massive aerobic vert. Target 15–25k ft/month. Z1/Z2 dominant.</div>
+      <span class="p-active-tag">● ACTIVE</span>
+      <div class="p-name">Ski Base</div>
+      <div class="p-dates">NOV 30 – JAN 3</div>
+      <div class="p-focus">Skinning volume and vert. Rebuild running. 9–12 hr/week.</div>
     </div>
 
     <div class="period">
       <span class="p-num">Block 06</span>
-      <div class="p-name">Ski Peak / Skimo Races</div>
-      <div class="p-dates">FEB 2027</div>
-      <div class="p-focus">Race-specific intensity. 1–2 tune-up skimo races (COSMIC/Idaho).</div>
+      <div class="p-name">50K Block</div>
+      <div class="p-dates">JAN 4–23, 2027</div>
+      <div class="p-focus">Running durability and downhill legs. Taper into Wilson Creek Frozen 50K (Jan 23).</div>
     </div>
 
     <div class="period">
       <span class="p-num">Block 07</span>
-      <div class="p-name">GT Race Prep</div>
-      <div class="p-dates">MAR 2027</div>
-      <div class="p-focus">Taper. Race simulation. Night-tour rehearsal. Gear shakedown.</div>
+      <div class="p-name">Recover + Kip Rand</div>
+      <div class="p-dates">JAN 24 – FEB 7</div>
+      <div class="p-focus">Absorb the 50K. Easy only up to Kip Rand skimo (Jan 30), then back to normal structure.</div>
+    </div>
+
+    <div class="period">
+      <span class="p-num">Block 08</span>
+      <div class="p-name">GT Build</div>
+      <div class="p-dates">FEB 8 – MAR 14</div>
+      <div class="p-focus">Nearly all skinning, 11–15 hr/week. Long skins from 5 to 8 hr, weekly threshold skin, one midnight start.</div>
+    </div>
+
+    <div class="period">
+      <span class="p-num">Block 09</span>
+      <div class="p-name">Taper</div>
+      <div class="p-dates">MAR 15–27, 2027</div>
+      <div class="p-focus">50–60% of peak volume. Short skins with a few hard efforts. Shift sleep.</div>
     </div>
 
     <div class="period gt">
@@ -217,19 +232,14 @@
       <span class="z-bpm">140–150</span><span class="z-purpose">Base building, long efforts</span>
     </div>
     <div class="zone-row">
-      <span class="z-tag">Z3</span><span>Tempo</span>
-      <div class="z-bar"><div class="z-bar-fill" style="left:43%;width:20%;opacity:0.55"></div></div>
-      <span class="z-bpm">151–162</span><span class="z-purpose">Threshold development</span>
+      <span class="z-tag">Z3</span><span>Moderate</span>
+      <div class="z-bar"><div class="z-bar-fill" style="left:43%;width:28%;opacity:0.6"></div></div>
+      <span class="z-bpm">150–167</span><span class="z-purpose">Gray zone. Threshold work sits at the top</span>
     </div>
     <div class="zone-row">
-      <span class="z-tag">Z4</span><span>Threshold</span>
-      <div class="z-bar"><div class="z-bar-fill" style="left:63%;width:8%;opacity:0.78"></div></div>
-      <span class="z-bpm">163–167</span><span class="z-purpose">AnT work, intervals</span>
-    </div>
-    <div class="zone-row">
-      <span class="z-tag">Z5</span><span>VO2max</span>
+      <span class="z-tag">Z4+</span><span>Hard</span>
       <div class="z-bar"><div class="z-bar-fill" style="left:71%;width:24%;opacity:1"></div></div>
-      <span class="z-bpm">168–180</span><span class="z-purpose">Short high-intensity intervals</span>
+      <span class="z-bpm">&gt;167</span><span class="z-purpose">Above AnT. Short intervals, race efforts</span>
     </div>
   </div>
 
@@ -240,28 +250,23 @@
     </div>
     <div class="zone-row">
       <span class="z-tag">Z1</span><span>Recovery</span>
-      <div class="z-bar"><div class="z-bar-fill" style="left:0%;width:24%;opacity:0.18"></div></div>
-      <span class="z-bpm">&lt;130</span><span class="z-purpose">Easy spin</span>
+      <div class="z-bar"><div class="z-bar-fill" style="left:0%;width:27%;opacity:0.18"></div></div>
+      <span class="z-bpm">&lt;133</span><span class="z-purpose">Active recovery only</span>
     </div>
     <div class="zone-row">
       <span class="z-tag">Z2</span><span>Aerobic</span>
-      <div class="z-bar"><div class="z-bar-fill" style="left:24%;width:22%;opacity:0.36"></div></div>
-      <span class="z-bpm">130–145</span><span class="z-purpose">Base building</span>
+      <div class="z-bar"><div class="z-bar-fill" style="left:27%;width:16%;opacity:0.36"></div></div>
+      <span class="z-bpm">133–142</span><span class="z-purpose">Base building, long efforts</span>
     </div>
     <div class="zone-row">
-      <span class="z-tag">Z3</span><span>Tempo</span>
-      <div class="z-bar"><div class="z-bar-fill" style="left:46%;width:18%;opacity:0.55"></div></div>
-      <span class="z-bpm">146–157</span><span class="z-purpose">Threshold development</span>
+      <span class="z-tag">Z3</span><span>Moderate</span>
+      <div class="z-bar"><div class="z-bar-fill" style="left:43%;width:29%;opacity:0.6"></div></div>
+      <span class="z-bpm">142–162</span><span class="z-purpose">Gray zone. Threshold work sits at the top</span>
     </div>
     <div class="zone-row">
-      <span class="z-tag">Z4</span><span>Threshold</span>
-      <div class="z-bar"><div class="z-bar-fill" style="left:64%;width:8%;opacity:0.78"></div></div>
-      <span class="z-bpm">158–162</span><span class="z-purpose">AnT work</span>
-    </div>
-    <div class="zone-row">
-      <span class="z-tag">Z5</span><span>VO2max</span>
+      <span class="z-tag">Z4+</span><span>Hard</span>
       <div class="z-bar"><div class="z-bar-fill" style="left:72%;width:23%;opacity:1"></div></div>
-      <span class="z-bpm">163–175</span><span class="z-purpose">Hard race efforts</span>
+      <span class="z-bpm">&gt;162</span><span class="z-purpose">Above AnT. Short intervals, race efforts</span>
     </div>
   </div>
 </section>
@@ -273,19 +278,19 @@
     <div class="session">
       <div class="sess-name">Threshold Intervals</div>
       <div class="sess-cat">MTB · Build Block · Tuesdays</div>
-      <div class="sess-prescr">3–4 × 8 min @ Z4 · 4 min recovery</div>
+      <div class="sess-prescr">3–4 × 8 min @ threshold · 4 min recovery</div>
       <div class="sess-detail">
-        Cycling Z4 = <strong>155–162 bpm</strong>. Protected, non-negotiable session.<br>
-        <strong>Purpose:</strong> Fix chronic Aerobic High (Z3–Z4) shortage flagged by Garmin Load Balance.
+        Cycling threshold = <strong>155–162 bpm</strong>, the top of Z3. Protected, non-negotiable session.<br>
+        <strong>Purpose:</strong> Fix chronic High Aerobic shortage flagged by Garmin Load Balance.
       </div>
     </div>
 
     <div class="session">
       <div class="sess-name">VO2max Intervals</div>
       <div class="sess-cat">MTB · Sharpen · Pre-A-Race</div>
-      <div class="sess-prescr">4 × 4 min @ Z5 · 4 min recovery</div>
+      <div class="sess-prescr">4 × 4 min @ Z4+ · 4 min recovery</div>
       <div class="sess-detail">
-        Cycling Z5 = <strong>168–175+ bpm</strong>. Introduced in build, peak in sharpen week.<br>
+        Cycling target = <strong>168–175+ bpm</strong>. Introduced in build, peak in sharpen week.<br>
         <strong>Purpose:</strong> Top-end fitness for short-track and race-day surges.
       </div>
     </div>
@@ -295,7 +300,7 @@
       <div class="sess-cat">MTB · Saturday Anchor</div>
       <div class="sess-prescr">2.0–2.5 hr @ Z2 · 1,500–3,000 ft</div>
       <div class="sess-detail">
-        Avg HR <strong>130–145 bpm</strong>. Foothills singletrack preferred.<br>
+        Avg HR <strong>133–142 bpm</strong>. Foothills singletrack preferred.<br>
         <strong>Purpose:</strong> Aerobic base, fat adaptation, durability for long race weekends.
       </div>
     </div>
@@ -313,35 +318,35 @@
 </section>
 
 <section>
-  <h2 class="s-label">Load Balance Status — May 2026</h2>
+  <h2 class="s-label">Load Balance Status — December 2026</h2>
 
   <div class="lb-rows">
     <div class="lb-row head">
       <span>Domain</span><span>Status</span><span>Diagnosis</span><span>Action</span>
     </div>
     <div class="lb-row">
-      <span class="lb-status">Low Aerobic (Z1–Z2)</span>
-      <span class="lb-status">↑ OVER</span>
-      <span>Above target — too much junk volume</span>
-      <span class="lb-action">Trim easy-zone time. Replace with structured Z2.</span>
-    </div>
-    <div class="lb-row">
-      <span class="lb-status">High Aerobic (Z3–Z4)</span>
-      <span class="lb-status">↓ SHORT</span>
-      <span>Chronically low — primary deficit</span>
-      <span class="lb-action">Tuesday Z4 intervals every week. Non-negotiable.</span>
-    </div>
-    <div class="lb-row">
-      <span class="lb-status">Anaerobic (Z5+)</span>
+      <span class="lb-status">Low Aerobic</span>
       <span class="lb-status">✓ ON TARGET</span>
-      <span>STXC races + sharpen blocks cover this</span>
-      <span class="lb-action">Maintain via short-track + 4×4 VO2 work.</span>
+      <span>Top of the target range</span>
+      <span class="lb-action">Keep easy days easy. Cap HR at AeT.</span>
+    </div>
+    <div class="lb-row">
+      <span class="lb-status">High Aerobic</span>
+      <span class="lb-status">↓ SHORT</span>
+      <span>Just under target · expected in a base block</span>
+      <span class="lb-action">One hard session a week. More threshold in the GT build.</span>
+    </div>
+    <div class="lb-row">
+      <span class="lb-status">Anaerobic</span>
+      <span class="lb-status">↓ SHORT</span>
+      <span>Just under target</span>
+      <span class="lb-action">Not a priority until the GT build.</span>
     </div>
   </div>
 
   <div class="note">
-    <strong>FLAG</strong> · Garmin status reads "MAINTAINING" rather than "PRODUCTIVE."
-    Root cause = Aerobic High deficit. Fix = protect Tuesday intervals through the build block.
+    <strong>FLAG</strong> · Garmin counts almost no load for backcountry tours, which are done without a chest strap.
+    In ski season, vert and hours are the better measure.
   </div>
 </section>
 
@@ -371,7 +376,7 @@
     </div>
     <div class="principle">
       <span class="pr-num">06</span>
-      <div class="pr-text"><strong>Partner is a system.</strong> Identify by fall 2026. Train together. Pace, communication, gear redundancy.</div>
+      <div class="pr-text"><strong>Partner is a system.</strong> Partner is set. Train together. Pace, communication, gear redundancy.</div>
     </div>
   </div>
 
